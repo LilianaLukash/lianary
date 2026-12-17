@@ -186,7 +186,7 @@ summary:focus-visible {
   display: flex;
   align-items: safe center;
   overflow: hidden;
-  background: #0c0b0a;
+  background: #0c0b0a url("images/mountains.webp") center right / cover no-repeat;
   padding: calc(var(--header) + 1.5rem) 0 4.5rem;
 }
 
@@ -201,8 +201,8 @@ summary:focus-visible {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(90deg, rgba(6, 6, 8, 0.94) 0%, rgba(6, 6, 8, 0.78) 34%, rgba(6, 6, 8, 0.28) 58%, rgba(6, 6, 8, 0.18) 100%),
-    linear-gradient(180deg, rgba(6, 6, 8, 0.15), rgba(6, 6, 8, 0.55));
+    linear-gradient(90deg, rgba(6, 6, 8, 0.92) 0%, rgba(6, 6, 8, 0.72) 28%, rgba(6, 6, 8, 0.28) 52%, rgba(6, 6, 8, 0.12) 100%),
+    linear-gradient(180deg, rgba(6, 6, 8, 0.2), transparent 28%, rgba(6, 6, 8, 0.45));
 }
 
 .hero-grid {
@@ -403,20 +403,28 @@ section[id] { scroll-margin-top: 88px; }
 .use-card p { color: #514c45; font-size: 0.95rem; }
 
 .summit {
-  position: relative;
   margin: 0;
-  min-height: 520px;
-  overflow: hidden;
   background: #111;
+  align-self: center;
 }
 
 .summit img {
-  position: absolute;
-  inset: 0;
+  display: block;
   width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: 62% 42%;
+  height: auto;
+}
+
+.scene-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.85rem;
+  margin-top: 1.8rem;
+}
+
+.scene-row img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 .summit figcaption {
@@ -459,22 +467,21 @@ section[id] { scroll-margin-top: 88px; }
 .dose-grid li { text-align: center; }
 
 .medallion {
-  width: 92px;
-  height: 92px;
-  margin: 0 auto 0.8rem;
+  width: 118px;
+  height: 118px;
+  margin: 0 auto 0.85rem;
   border-radius: 50%;
-  display: grid;
-  place-items: center;
-  border: 2px solid rgba(245, 196, 0, 0.35);
+  display: block;
+  overflow: hidden;
+  border: 2px solid rgba(245, 196, 0, 0.45);
 }
 
-.medallion svg { width: 64px; height: 64px; }
-.medallion-leaf { background: radial-gradient(circle at 40% 35%, #2f8a58, #123d28); }
-.medallion-powder { background: radial-gradient(circle at 40% 35%, #f7f4ee, #b7ad9c); }
-.medallion-mane { background: radial-gradient(circle at 40% 35%, #fffaf1, #d9c7a4); }
-.medallion-root { background: radial-gradient(circle at 40% 35%, #f0d7a4, #8a6232); }
-.medallion-crystal { background: radial-gradient(circle at 40% 35%, #fff6d4, #c6a44a); }
-.medallion-bean { background: radial-gradient(circle at 40% 35%, #6a4632, #24140e); }
+.medallion img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
 
 .dose-grid h3 {
   font-size: 0.95rem;
@@ -563,7 +570,12 @@ section[id] { scroll-margin-top: 88px; }
 
 .how-photo { margin: 0; text-align: center; }
 
-.how-photo img { width: min(520px, 100%); }
+.how-photo img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  object-position: 72% center;
+}
 
 .how-photo figcaption {
   margin-top: 0.4rem;
@@ -830,18 +842,26 @@ section[id] { scroll-margin-top: 88px; }
   .footer-grid,
   .dose-grid,
   .review-grid,
-  .review-more {
+  .review-more,
+  .scene-row {
     grid-template-columns: 1fr;
   }
 
-  .hero { align-items: flex-start; padding-bottom: 6rem; }
+  .hero {
+    align-items: flex-start;
+    padding-bottom: 6rem;
+    background-position: 70% 30%;
+  }
+  .hero-shade {
+    background: linear-gradient(180deg, rgba(6, 6, 8, 0.88) 0%, rgba(6, 6, 8, 0.7) 36%, rgba(6, 6, 8, 0.22) 72%, rgba(6, 6, 8, 0.16) 100%);
+  }
   .hero-visual img { width: min(460px, 100%); }
   .perks ul {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 0.9rem 1rem;
   }
-  .summit { min-height: 380px; order: -1; }
+  .summit { order: -1; }
   .dose-grid { grid-template-columns: repeat(3, 1fr); gap: 1.3rem 0.6rem; }
   .spec-list { grid-template-columns: 1fr 1fr; gap: 0.9rem; }
   .spec-list li:last-child { grid-column: 1 / -1; }
