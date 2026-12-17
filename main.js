@@ -28,4 +28,19 @@
       toggle.setAttribute("aria-expanded", "false");
     }
   });
+
+  var reviewToggle = document.getElementById("review-toggle");
+  var reviewMore = document.getElementById("review-more");
+  if (reviewToggle && reviewMore) {
+    reviewToggle.addEventListener("click", function () {
+      var open = reviewMore.hasAttribute("hidden");
+      if (open) {
+        reviewMore.removeAttribute("hidden");
+      } else {
+        reviewMore.setAttribute("hidden", "");
+      }
+      reviewToggle.setAttribute("aria-expanded", open ? "true" : "false");
+      reviewToggle.textContent = open ? "Show fewer reviews" : "See more reviews";
+    });
+  }
 })();

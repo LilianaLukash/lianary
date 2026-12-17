@@ -573,6 +573,85 @@ section[id] { scroll-margin-top: 88px; }
   letter-spacing: 0.03em;
 }
 
+.reviews {
+  background: #ece7dc;
+  color: #1a1814;
+  padding: 5.5rem 0;
+}
+
+.reviews .kicker { color: var(--gold-deep); }
+.reviews .section-head .prose { color: #514c45; }
+
+.review-grid,
+.review-more {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.review-more[hidden] { display: none; }
+
+.review-card {
+  background: #fffdf8;
+  border: 1px solid #e4ddd0;
+  padding: 1.25rem 1.2rem 1.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.review-card h3 {
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 1.3;
+  text-transform: none;
+}
+
+.stars {
+  color: var(--gold-deep);
+  letter-spacing: 0.12em;
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+.review-by {
+  color: #6d675e;
+  font-size: 0.82rem;
+}
+
+.review-by span {
+  color: #1f6b3a;
+  font-weight: 600;
+}
+
+.review-card p:last-child {
+  color: #3c3832;
+  font-size: 0.98rem;
+}
+
+.review-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.4rem;
+  margin-top: 1.6rem;
+}
+
+.btn-line {
+  background: transparent;
+  color: #16140e;
+  border: 2px solid #16140e;
+}
+
+.btn-line:hover { background: #16140e; color: var(--gold); }
+
+.review-amazon {
+  color: #3c3832;
+  font-size: 0.92rem;
+}
+
 .buy { padding: 5.5rem 0; }
 
 .buy-grid {
@@ -749,7 +828,9 @@ section[id] { scroll-margin-top: 88px; }
   .buy-grid,
   .faq-wrap,
   .footer-grid,
-  .dose-grid {
+  .dose-grid,
+  .review-grid,
+  .review-more {
     grid-template-columns: 1fr;
   }
 
