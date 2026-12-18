@@ -789,52 +789,90 @@ section[id] { scroll-margin-top: 88px; }
 
 .site-footer {
   background: #07080b;
-  padding: 3.2rem 0 2rem;
-  border-top: 1px solid var(--line);
+  padding: 1.35rem 0 1.15rem;
+  border-top: 1px solid rgba(245, 196, 0, 0.28);
 }
 
-.footer-grid {
-  display: grid;
-  grid-template-columns: 1.4fr 0.8fr 1fr;
-  gap: 2rem;
+.footer-top {
+  display: flex;
+  align-items: center;
+  gap: 1.4rem 1.8rem;
 }
 
-.footer-grid p { color: #b7b1a6; margin-top: 0.8rem; max-width: 36ch; }
+.footer-top .logo img { height: 28px; }
 
-.footer-label {
-  color: var(--gold) !important;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  font-size: 0.72rem;
-  font-weight: 700;
-  margin: 0 0 0.6rem !important;
+.footer-blurb {
+  margin: 0;
+  color: #9a948a;
+  font-size: 0.82rem;
+  letter-spacing: 0.01em;
 }
 
-.footer-grid a {
-  display: block;
-  text-decoration: none;
-  margin: 0.25rem 0;
+.footer-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 0.95rem;
+  margin-left: auto;
+}
+
+.footer-nav a {
   color: #efeae1;
+  text-decoration: none;
+  font-size: 0.86rem;
 }
 
-.footer-grid a:hover { color: var(--gold); }
-.footer-grid .logo { margin-bottom: 0.2rem; }
-.footer-grid .logo img { height: 32px; }
+.footer-nav a:hover { color: var(--gold); }
 
-.legal {
-  margin-top: 2.2rem;
-  padding-top: 1.3rem;
+.footer-amazon {
+  color: var(--gold) !important;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 0.72rem !important;
+  font-weight: 700;
+}
+
+.footer-legal {
+  margin-top: 0.95rem;
+  padding-top: 0.8rem;
   border-top: 1px solid var(--line);
 }
 
-.legal p {
-  color: #8d877e;
-  font-size: 0.8rem;
-  max-width: 95ch;
-  margin-top: 0.55rem;
+.footer-legal p {
+  margin: 0.28rem 0 0;
+  color: #7d786f;
+  font-size: 0.72rem;
+  line-height: 1.45;
+  max-width: 92ch;
 }
 
-.copy { margin-top: 1rem !important; }
+.footer-meta {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 0.7rem;
+}
+
+.footer-meta p {
+  margin: 0;
+  color: #6e6962;
+  font-size: 0.72rem;
+}
+
+.credit {
+  font-size: 0.62rem !important;
+  letter-spacing: 0.04em;
+  color: #8a847c !important;
+}
+
+.credit a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.credit a:hover { color: var(--gold); }
 
 .buybar { display: none; }
 
@@ -844,7 +882,6 @@ section[id] { scroll-margin-top: 88px; }
   .how-grid,
   .buy-grid,
   .faq-wrap,
-  .footer-grid,
   .dose-grid,
   .review-grid,
   .review-more,
@@ -907,6 +944,8 @@ section[id] { scroll-margin-top: 88px; }
     background: #0c0c0e;
     border-top: 1px solid rgba(245, 196, 0, 0.4);
   }
+  .footer-top { flex-wrap: wrap; }
+  .footer-nav { margin-left: 0; }
   .buybar strong { display: block; font-size: 0.95rem; }
   .buybar span { color: var(--muted); font-size: 0.78rem; }
   body { padding-bottom: 74px; }
