@@ -140,7 +140,11 @@ summary:focus-visible {
   font-size: 1.2rem;
 }
 
-.logo svg { width: 32px; height: 32px; flex: none; }
+.logo img {
+  display: block;
+  height: 36px;
+  width: auto;
+}
 
 .nav-links {
   display: flex;
@@ -815,6 +819,7 @@ section[id] { scroll-margin-top: 88px; }
 
 .footer-grid a:hover { color: var(--gold); }
 .footer-grid .logo { margin-bottom: 0.2rem; }
+.footer-grid .logo img { height: 32px; }
 
 .legal {
   margin-top: 2.2rem;
