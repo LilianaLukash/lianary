@@ -789,61 +789,48 @@ section[id] { scroll-margin-top: 88px; }
 
 .site-footer {
   background: #07080b;
-  padding: 1.35rem 0 1.15rem;
-  border-top: 1px solid rgba(245, 196, 0, 0.28);
-}
-
-.footer-top {
-  display: flex;
-  align-items: center;
-  gap: 1.4rem 1.8rem;
-}
-
-.footer-top .logo img { height: 28px; }
-
-.footer-blurb {
-  margin: 0;
-  color: #9a948a;
-  font-size: 0.82rem;
-  letter-spacing: 0.01em;
-}
-
-.footer-nav {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.35rem 0.95rem;
-  margin-left: auto;
-}
-
-.footer-nav a {
-  color: #efeae1;
-  text-decoration: none;
-  font-size: 0.86rem;
-}
-
-.footer-nav a:hover { color: var(--gold); }
-
-.footer-amazon {
-  color: var(--gold) !important;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  font-size: 0.72rem !important;
-  font-weight: 700;
-}
-
-.footer-legal {
-  margin-top: 0.95rem;
-  padding-top: 0.8rem;
+  padding: 1.7rem 0 1.15rem;
   border-top: 1px solid var(--line);
 }
 
-.footer-legal p {
-  margin: 0.28rem 0 0;
-  color: #7d786f;
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 0.8fr 1fr;
+  gap: 1rem 2rem;
+}
+
+.footer-grid p { color: #b7b1a6; margin-top: 0.45rem; max-width: 36ch; }
+
+.footer-label {
+  color: var(--gold) !important;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
   font-size: 0.72rem;
-  line-height: 1.45;
-  max-width: 92ch;
+  font-weight: 700;
+  margin: 0 0 0.35rem !important;
+}
+
+.footer-grid a {
+  display: block;
+  text-decoration: none;
+  margin: 0.12rem 0;
+  color: #efeae1;
+}
+
+.footer-grid a:hover { color: var(--gold); }
+.footer-grid .logo img { height: 30px; }
+
+.legal {
+  margin-top: 1rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--line);
+}
+
+.legal p {
+  color: #8d877e;
+  font-size: 0.78rem;
+  max-width: 95ch;
+  margin-top: 0.3rem;
 }
 
 .footer-meta {
@@ -851,14 +838,10 @@ section[id] { scroll-margin-top: 88px; }
   align-items: baseline;
   justify-content: space-between;
   gap: 1rem;
-  margin-top: 0.7rem;
+  margin-top: 0.55rem;
 }
 
-.footer-meta p {
-  margin: 0;
-  color: #6e6962;
-  font-size: 0.72rem;
-}
+.footer-meta p { margin: 0; max-width: none; }
 
 .credit {
   font-size: 0.62rem !important;
@@ -867,6 +850,8 @@ section[id] { scroll-margin-top: 88px; }
 }
 
 .credit a {
+  display: inline;
+  margin: 0;
   color: inherit;
   text-decoration: underline;
   text-underline-offset: 2px;
@@ -882,6 +867,7 @@ section[id] { scroll-margin-top: 88px; }
   .how-grid,
   .buy-grid,
   .faq-wrap,
+  .footer-grid,
   .dose-grid,
   .review-grid,
   .review-more,
@@ -944,8 +930,6 @@ section[id] { scroll-margin-top: 88px; }
     background: #0c0c0e;
     border-top: 1px solid rgba(245, 196, 0, 0.4);
   }
-  .footer-top { flex-wrap: wrap; }
-  .footer-nav { margin-left: 0; }
   .buybar strong { display: block; font-size: 0.95rem; }
   .buybar span { color: var(--muted); font-size: 0.78rem; }
   body { padding-bottom: 74px; }
